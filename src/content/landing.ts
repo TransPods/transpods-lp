@@ -21,6 +21,7 @@ export const landing = {
     links: [
       { label: "Kotorivaについて", href: "#about" },
       { label: "キャラクター", href: "#characters" },
+      { label: "法人のお客様へ", href: "/business" },
     ],
     cta: "先行登録",
   },
@@ -152,6 +153,10 @@ export const landing = {
 
   /** 6. フッター */
   footer: {
+    business: {
+      label: "法人のお客様へ",
+      href: "/business",
+    },
     contact: {
       label: "お問い合わせ",
       href: "https://docs.google.com/forms/d/e/1FAIpQLSf-dLsHo7Al2x4tLaapsY2H0ZZKXfwpuxC2zYWvRPqwY4FwTg/viewform?usp=dialog",
