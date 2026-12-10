@@ -20,8 +20,14 @@ export function Footer() {
     <footer className="w-full bg-white border-t border-zinc-100 py-8 sm:py-10">
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-6 lg:px-12 md:flex-row">
         
-        {/* Left: Contact Link */}
-        <div className="flex items-center">
+        {/* Left: Business & Contact Links */}
+        <div className="flex items-center gap-6">
+          <Link
+            href={footer.business.href}
+            className="text-sm font-medium text-[#666779] hover:text-[#807EF1] transition-colors"
+          >
+            {footer.business.label}
+          </Link>
           <a
             href={footer.contact.href}
             target="_blank"
