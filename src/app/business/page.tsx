@@ -8,15 +8,34 @@ import { BusinessStart } from "@/components/business/business-start";
 import { BusinessContact } from "@/components/business/business-contact";
 import { Footer } from "@/components/sections/footer";
 import { business } from "@/content/business";
+import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: business.meta.title,
   description: business.meta.description,
   alternates: { canonical: "/business" },
+  // openGraph・twitter はルートの設定を丸ごと置き換えるので、画像やサイト名もここで指定する
   openGraph: {
+    type: "website",
+    locale: siteConfig.locale,
+    siteName: siteConfig.name,
     title: business.meta.title,
     description: business.meta.description,
     url: "/business",
+    images: [
+      {
+        url: siteConfig.ogImage,
+        width: 1200,
+        height: 630,
+        alt: business.meta.title,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: business.meta.title,
+    description: business.meta.description,
+    images: [siteConfig.ogImage],
   },
 };
 
