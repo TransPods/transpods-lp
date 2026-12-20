@@ -4,6 +4,7 @@ import { BusinessHero } from "@/components/business/business-hero";
 import { BusinessProblem } from "@/components/business/business-problem";
 import { BusinessFlow } from "@/components/business/business-flow";
 import { BusinessFit } from "@/components/business/business-fit";
+import { BusinessCases } from "@/components/business/business-cases";
 import { BusinessStart } from "@/components/business/business-start";
 import { BusinessContact } from "@/components/business/business-contact";
 import { Footer } from "@/components/sections/footer";
@@ -49,6 +50,7 @@ export default function BusinessPage() {
         <BusinessProblem />
         <BusinessFlow />
         <BusinessFit />
+        <BusinessCases />
         <BusinessStart />
         <BusinessContact />
       </main>
