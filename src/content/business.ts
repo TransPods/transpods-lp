@@ -99,13 +99,32 @@ export const business = {
     ],
   },
 
-  /** 5. 始め方 */
+  /** 5. 制作事例（掲載の了承を得た番組だけ） */
+  cases: {
+    title: "制作事例",
+    items: [
+      {
+        id: "success-arts",
+        program: "起業前のお金と暮らし相談",
+        maker: "Success arts Consulting",
+        description:
+          "noteで書いてきた起業とお金の記事をもとに、起業の専門家と、子育てをしながら起業を考える聞き手の2人の会話で届ける番組です。",
+        coverImage: "/cases/kigyomae-okane-kurashi.jpg",
+        listen: {
+          label: "Apple Podcastsで聴く",
+          href: "https://podcasts.apple.com/jp/podcast/id6841378362",
+        },
+      },
+    ],
+  },
+
+  /** 6. 始め方 */
   start: {
     title: "まずは3か月の試行から",
     body: "月数本の番組から始め、数字を見ながら続け方を一緒に決めます。費用は内容に合わせてご提案します。",
   },
 
-  /** 6. 運営 */
+  /** 7. 運営 */
   operator: {
     title: "運営",
     lines: [
@@ -114,7 +133,7 @@ export const business = {
     ],
   },
 
-  /** 7. 問い合わせ */
+  /** 8. 問い合わせ */
   contact: {
     title: "まずは30分、お話を聞かせてください",
     body: "今のお客様向けの発信で足りないこと、音声で補えそうなことを伺います。営業ではなく、まずはお話を伺うところから始めます。",
